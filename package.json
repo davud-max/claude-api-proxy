@@ -1,0 +1,13 @@
+{
+  "name": "claude-api-proxy",
+  "version": "1.0.0",
+  "description": "Simple Claude API proxy for Vercel",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18"
+  }
+}
